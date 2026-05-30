@@ -1,0 +1,51 @@
+### Register user
+POST http://localhost:8080/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Jochen",
+  "email": "jochen.szostek@gmail.com",
+  "password": "password"
+}
+
+### Login User OK
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "jochen.szostek@gmail.com",
+  "password": "password"
+}
+
+### Login User NOK
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "nechoj.szostek@gmail.com",
+  "password": "password"
+}
+
+
+### GET request to example server
+< {%
+    request.variables.set("auth_token", "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjZDc5ZGEyYS02ZDU2LTRkMzQtOTU3OS05MTlkNmI3ODA4ZTAiLCJpYXQiOjE3ODAxNDQyODQsImV4cCI6MTc4MDIzMDY4NH0.OlQON_m-Y1pzneGvwWfwyr6Udj-Fsq91pGxHqLaHV8A")
+%}
+GET http://localhost:8080/api/unconferences
+Authorization: Bearer {{auth_token}}
+
+
+### GET request to example server
+< {%
+    request.variables.set("auth_token", "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjZDc5ZGEyYS02ZDU2LTRkMzQtOTU3OS05MTlkNmI3ODA4ZTAiLCJpYXQiOjE3ODAxNDQyODQsImV4cCI6MTc4MDIzMDY4NH0.OlQON_m-Y1pzneGvwWfwyr6Udj-Fsq91pGxHqLaHV8A")
+%}
+POST http://localhost:8080/api/unconferences
+Authorization: Bearer {{auth_token}}
+Content-Type: application/json
+
+{
+  "title": "DDD Belgium - Unconference",
+  "description": "Organized by Jochen",
+  "scheduledAt": "2017-12-27T11:23:58+01:00",
+  "room": "Koningin Elisabethzaal"
+}

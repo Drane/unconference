@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: unconference
+
+jwt:
+  secret: Y2hhbmdlLXRoaXMtc2VjcmV0LWtleS1pbi1wcm9kdWN0aW9uLW9ubHkh
+  expiration: 86400000
