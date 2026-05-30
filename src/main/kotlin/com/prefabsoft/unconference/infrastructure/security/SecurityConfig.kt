@@ -32,6 +32,12 @@ class SecurityConfig(private val jwtAuthenticationManager: JwtAuthenticationMana
             }
             .authorizeExchange {
                 it.pathMatchers("/api/auth/**").permitAll()
+                    .pathMatchers(
+                        "/swagger-ui.html",
+                        "/swagger-ui/**",
+                        "/v3/api-docs/**",
+                        "/webjars/**",
+                    ).permitAll()
                     .anyExchange().authenticated()
             }
             .addFilterAt(jwtAuthenticationWebFilter(), SecurityWebFiltersOrder.AUTHENTICATION)

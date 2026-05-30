@@ -9,6 +9,8 @@ import com.prefabsoft.unconference.application.port.inbound.ListUnconferencesPor
 import com.prefabsoft.unconference.domain.model.Unconference
 import com.prefabsoft.unconference.domain.model.UnconferenceId
 import com.prefabsoft.unconference.domain.model.UserId
+import io.swagger.v3.oas.annotations.security.SecurityRequirement
+import io.swagger.v3.oas.annotations.tags.Tag
 import org.springframework.http.HttpStatus
 import org.springframework.security.core.Authentication
 import org.springframework.web.bind.annotation.GetMapping
@@ -20,6 +22,8 @@ import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 import java.util.UUID
 
+@Tag(name = "Unconferences", description = "Schedule and join unconference sessions")
+@SecurityRequirement(name = "bearer")
 @RestController
 @RequestMapping("/api/unconferences")
 class UnconferenceController(
