@@ -21,7 +21,7 @@ class UnconferenceTest {
     )
 
     @Nested
-    inner class `join` {
+    inner class Join {
 
         @Test
         fun `adds the user to participants`() {

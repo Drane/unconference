@@ -33,7 +33,7 @@ class ListUnconferencesUseCaseTest {
     )
 
     @Nested
-    inner class `listAll` {
+    inner class ListAll {
 
         @Test
         fun `returns an empty list when no sessions have been scheduled`() {

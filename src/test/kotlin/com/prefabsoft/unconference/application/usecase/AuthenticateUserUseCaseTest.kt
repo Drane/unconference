@@ -28,7 +28,7 @@ class AuthenticateUserUseCaseTest {
     }
 
     @Nested
-    inner class `authenticate` {
+    inner class Authenticate {
 
         @Test
         fun `returns a token for valid credentials`() {

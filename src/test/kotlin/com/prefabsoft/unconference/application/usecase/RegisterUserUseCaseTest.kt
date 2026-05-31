@@ -23,7 +23,7 @@ class RegisterUserUseCaseTest {
     }
 
     @Nested
-    inner class `register` {
+    inner class Register {
 
         @Test
         fun `persists and returns the new user`() {

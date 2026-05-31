@@ -31,8 +31,8 @@ class SecurityConfig(private val jwtAuthenticationManager: JwtAuthenticationMana
                 }
             }
             .authorizeExchange {
-                it.pathMatchers("/api/auth/**").permitAll()
-                    .pathMatchers(
+                it.pathMatchers(
+                        "/api/auth/**",
                         "/swagger-ui.html",
                         "/swagger-ui/**",
                         "/v3/api-docs/**",

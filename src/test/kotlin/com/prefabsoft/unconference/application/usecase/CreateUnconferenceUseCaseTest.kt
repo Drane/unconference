@@ -23,7 +23,7 @@ class CreateUnconferenceUseCaseTest {
     }
 
     @Nested
-    inner class `create` {
+    inner class Create {
 
         private val organizerId = UserId.new()
         private val scheduledAt = Instant.parse("2026-06-01T14:00:00Z")
